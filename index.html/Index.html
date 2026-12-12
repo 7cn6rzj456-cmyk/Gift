@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday to my love ❤️</title>
+<meta property="og:title" content="Happy Birthday to my love ❤️">
+<meta property="og:description" content="Chi 7aja khassa lik 🕷️❤️">
+<meta property="og:image" content="https://pngimg.com/d/spider_man_PNG40.png">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;font-family:'Quicksand',sans-serif;color:#333}
+.page{max-width:430px;margin:0 auto;min-height:100vh;border:2px dashed #ffc2d1;padding:20px;background:#fff}
+.center{text-align:center}
+.red{color:#d61f2c}.blue{color:#1a3a8f}
+.script{font-family:'Caveat',cursive}
+.small{font-size:13px;color:#555}
+.spider-img{width:190px;display:block;margin:0 auto}
+.spider-small{width:110px;display:block;margin:0 auto}
+.boxes{display:flex;gap:8px;justify-content:center;margin:18px 0}
+.boxes input{width:52px;height:52px;text-align:center;font-size:26px;border:2px solid #ffb3c1;border-radius:10px;outline:none;font-weight:bold}
+.btn{display:inline-block;padding:12px 32px;border:1.5px solid #d61f2c;background:#fff;color:#d61f2c;border-radius:30px;font-weight:bold;cursor:pointer;margin:8px 4px;font-size:13px}
+.btn-fill{background:#e11d2e;color:#fff;border:none;box-shadow:0 4px 14px rgba(225,29,46,.4)}
+.hidden{display:none}
+.error{border:1.5px solid #d61f2c;color:#d61f2c;padding:8px 16px;border-radius:10px;display:inline-block;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.card{border:1.5px solid #ffd0da;border-radius:16px;padding:12px 8px;text-align:center;cursor:pointer;background:#fff}
+.card img{width:90px;height:90px;object-fit:contain}
+.card p{margin:8px 0 0;font-size:13px;font-weight:700;color:#1a3a8f}
+.card.active{border-color:#e11d2e;border-width:2px}
+.mem-row{display:flex;gap:8px;justify-content:center;margin:15px 0}
+.mem{width:32%;background:#fff;border:1px solid #ffd0da;border-radius:8px;padding:6px 6px 18px;position:relative;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.mem img{width:100%;height:110px;object-fit:cover;border-radius:4px;display:block}
+.mem span{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#fff;border:1px solid #ffd0da;padding:2px 8px;border-radius:10px;font-family:'Caveat',cursive;color:#d61f2c;font-size:14px}
+.mem i{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);color:#e11d2e;font-size:16px}
+.flower-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+.flower-box{border:1.5px solid #e5e5e5;border-radius:10px;padding:14px 8px;font-size:15px;font-weight:700;text-align:center;line-height:1.6;background:#fff;min-height:70px;display:flex;align-items:center;justify-content:center;color:#1a3a8f}
+.letter{border-left:4px solid #e11d2e;border-right:1px solid #ffd0da;border-top:1px solid #ffd0da;border-bottom:1px solid #ffd0da;padding:22px 18px;text-align:left;line-height:1.9;font-size:15.5px;color:#1a3a8f;border-radius:0 16px 16px 0;background:#fff}
+.song-img{width:190px;border:1.5px solid #ffd0da;border-radius:20px;padding:8px;display:block;margin:0 auto;background:#fff}
+</style>
+</head>
+<body>
+
+<div class="page center" id="page-lock">
+<img class="spider-small" src="https://pngimg.com/d/spider_man_PNG40.png">
+<h1 class="script red" style="font-size:38px;margin:10px 0">Dkhel tarikh sirri</h1>
+<p class="small">tarikh li kan3erfo ghir ana wiyak ♡</p>
+<div class="boxes"><input id="d1" maxlength="1" inputmode="numeric"><input id="d2" maxlength="1" inputmode="numeric"><input id="d3" maxlength="1" inputmode="numeric"><input id="d4" maxlength="1" inputmode="numeric"></div>
+<div id="err" class="hidden"><span class="error">LA, 3AWED JERREB</span></div><br>
+<button class="btn" onclick="unlock()">7EL ♡</button>
+<p class="small">Hint: 2007 - 3am li tzaditi fih</p>
+</div>
+
+<div class="page center hidden" id="page-hello">
+<img class="spider-img" src="https://pngimg.com/d/spider_man_PNG40.png">
+<div class="blue script" style="font-size:40px;line-height:0.8">Salam</div>
+<div class="red script" style="font-size:52px;line-height:1">7bibi!</div>
+<p style="font-size:14px;color:#1a3a8f;margin-top:12px">Bghiti t7el l-cadeau dyalek?</p>
+<br>
+<button class="btn btn-fill" onclick="show('page-gifts')">IYEH 3AFAK</button><br>
+<button class="btn" onclick="noThanks()">LA CHOKRAN</button>
+<p id="no-msg" class="small"></p>
+</div>
+
+<div class="page center hidden" id="page-gifts">
+<img class="spider-small" src="https://pngimg.com/d/spider_man_PNG40.png" style="width:80px">
+<div class="red script" style="font-size:36px;margin-top:-10px">Khtar cadeau</div>
+<p class="small" style="color:#1a3a8f">Khtar wahed bach t7ello ↓</p>
+<div class="grid">
+<div class="card" onclick="show('page-mem')"><img src="https://pngimg.com/d/spider_man_PNG40.png"><p>Tsawer<br>Dyalna</p></div>
+<div class="card" onclick="show('page-flowers')"><img src="https://pngimg.com/d/spider_man_PNG40.png"><p>Ward<br>Virtual</p></div>
+<div class="card" onclick="show('page-song')"><img src="https://pngimg.com/d/spider_man_PNG40.png"><p>L-ghnya<br>Dyalna</p></div>
+<div class="card active" onclick="show('page-letter')"><img src="https://pngimg.com/d/spider_man_PNG40.png"><p>Bra<br>Dyal l-7ob</p></div>
+</div>
+<button class="btn" onclick="show('page-hello')">RJE3</button>
+</div>
+
+<div class="page center hidden" id="page-mem">
+<img class="spider-img" src="https://pngimg.com/d/spider_man_PNG40.png" style="width:170px">
+<div class="mem-row">
+<div class="mem"><span>my fav</span><img src="https://i.postimg.cc/44jRrYjC/3AEBBEF2-0B54-402B-999F-62C413803F26.jpg"><i>❤️</i></div>
+<div class="mem"><span>zwin</span><img src="https://i.postimg.cc/xdZ6czKw/IMG-2246.jpg"><i>❤️</i></div>
+<div class="mem"><span>dima</span><img src="https://i.postimg.cc/zDKxG33j/IMG-2249.jpg"><i>❤️</i></div>
+</div>
+<button class="btn" onclick="show('page-gifts')">RJE3</button>
+</div>
+
+<div class="page center hidden" id="page-flowers">
+<div class="flower-grid">
+<div class="flower-box">Kanbghik ❤️</div>
+<div class="flower-box">Kanmot elik ❤️</div>
+<div class="flower-box">Kanhmaq elik ❤️</div>
+<div class="flower-box">Ktikit dyali ❤️</div>
+<div style="text-align:center"><img src="https://pngimg.com/d/spider_man_PNG40.png" style="width:90px"><div class="red script" style="font-size:22px">TULIP</div><div style="font-size:11px;color:#1a3a8f">b7alek nta —<br>nadir o zwin</div></div>
+<div class="flower-box">Kbida dyali ❤️</div>
+<div class="flower-box">Qtyt dyali ❤️</div>
+<div class="flower-box">Hbiba ❤️</div>
+<div class="flower-box">Muaaah 😘❤️</div>
+</div>
+<div class="script red" style="font-size:28px;margin-top:14px;opacity:.6">lik nta</div>
+<button class="btn" onclick="show('page-gifts')">RJE3</button>
+</div>
+
+<div class="page center hidden" id="page-song">
+<p class="blue script" style="font-size:20px">Had l-ghnya dima kat-fekkerni fik</p>
+<img class="song-img" src="https://pngimg.com/d/spider_man_PNG40.png">
+<div style="border:1.5px solid #ffd0da;border-radius:18px;padding:18px;margin-top:14px">
+<div style="width:42px;height:42px;border:1.5px solid #e11d2e;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;color:#e11d2e;font-size:16px">▶</div>
+<div style="font-size:13px;margin-top:10px;color:#1a3a8f">L-ghnya dyalna</div>
+<div class="red script" style="font-size:20px">lik nta ♫</div>
+<a href="https://open.spotify.com/intl-fr/track/1cUvTaX0WHQZNd8WLHn3Fx" target="_blank" class="btn btn-fill" style="margin-top:10px">▶ CHGHEL F SPOTIFY</a>
+<div style="height:4px;background:#eee;border-radius:10px;margin-top:16px;position:relative"><div style="position:absolute;left:0;top:-4px;width:14px;height:14px;background:#fff;border:1px solid #ddd;border-radius:50%"></div></div>
+</div>
+<p class="blue script" style="font-size:18px">Kol kelma fiha kat-ban b7alna 💕</p>
+<button class="btn" onclick="show('page-gifts')">RJE3</button>
+</div>
+
+<div class="page hidden" id="page-letter">
+<div class="center"><img src="https://pngimg.com/d/spider_man_PNG40.png" style="width:120px"></div>
+<div class="center red script" style="font-size:36px;margin:5px 0">Happy Birthday to my love</div>
+<div class="letter">
+<p><i>L 7bibi,</i></p>
+<p>Nta kter bzaf men ghir wahed l-insan 3adi f 3iniya, kter men dakchi li 3emrek t-kheyelt.</p>
+<p>Merrat, kan-9elleb 3la l-kelmat bach n-3ebber lik chno kat-3ni liya, o kan-7ess b7al l-kelmat 9lal bzaf.</p>
+<p>Nta l-ewwel wahed li 7essit m3ah b7al haka. Ma 3emri kount kan-t-kheyel ghadi n-l9a chi wahed b7alek, chi wahed li ghadi y-welli joze2 men nhari, men 7yati kamla.</p>
+<p>9bel mennek, 3emri ma t-kheyelt chi wahed ghadi y-welli mohim liya b had d-daraja. Nta l-ewwel wahed li bghit y-koun 7daya dima.</p>
+<p>Nta l-wahed li kan-fekker fih mli kan-koun fer7ana, o mli kan-koun 3ayana, o mli kan-koun m-khel3a. Nta l-wahed li kan-fekker fih f kol nhar.</p>
+<p>O ma n-9derch n-t-kheyel nhari bla bik. Nta wlliti mohim bzaf f 7yati, kter men li kan-t-9eyyel.</p>
+<p>Nta a7sen wahed 3reft f 7yati. Kan-bghi fik l-7nana dyalek, l-9elb dyalek, o ga3 dakchi li nass kay-7essbo 3oyob, ana kan-chofhom zwinin fik.</p>
+<p>Nta l-wahed li kan-bghi n-3awed lih kolchi, n-3awed lih nhari, t3abi, fer7i. Ma kan-3yach men l-hdra m3ak, 7it l-hdra m3ak kat-7essessni b l-aman.</p>
+<p>Chokran 3la kol la7da dewweznaha bjouj, 3la kol dhka, 3la kol conversation. Nta l-wahed li khllani n-7ess b l-aman o b l-7ob b-shkel 3emri ma 7essit bih.</p>
+<p>2007 machi ghir 3am. Hiya l-3am li tzad fih a7sen wahed 3reft f 7yati. L-3am li tzad fih l-insan li ghadi y-beddel 7yati kamla.</p>
+<p>Kan-bghi n-gol lik chi 7aja: nta machi ghir wahed f 7yati, nta l-7yat dyali kamla. Nta l-wahed li kan-bghi n-kemmel m3ah tri9i.</p>
+<p>Kan-bghi n-gol lik: kan-bghiik, o ghadi n-b9a kan-bghiik. Nta l-ghali dyali.</p>
+<p style="text-align:right">Kanbghik dima,<br><span class="script red" style="font-size:24px">7bibtek ♡</span></p>
+</div>
+<div class="center"><button class="btn" onclick="show('page-gifts')">RJE3</button></div>
+</div>
+
+<script>
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo(0,0);}
+function unlock(){var code=document.getElementById('d1').value+document.getElementById('d2').value+document.getElementById('d3').value+document.getElementById('d4').value;if(code==='2007'){show('page-hello');}else{document.getElementById('err').classList.remove('hidden');document.querySelectorAll('.boxes input').forEach(i=>i.value='');document.getElementById('d1').focus();}}
+function noThanks(){document.getElementById('no-msg').innerText='Hahaha khassk t-gol IYEH! 🕷️❤️';}
+document.querySelectorAll('.boxes input').forEach((inp,i,arr)=>{inp.addEventListener('input',()=>{if(inp.value&&i<3)arr[i+1].focus();});});
+</script>
+</body>
+</html>
