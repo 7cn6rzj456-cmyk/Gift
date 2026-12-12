@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Gift For You ❤️</title>
+<meta property="og:title" content="A Gift For You ❤️">
+<meta property="og:description" content="POV: He told you he loves Spider-Man 🕷️❤️">
+<meta property="og:image" content="https://i.postimg.cc/8C2yXf0Q/spiderman.jpg">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;font-family:'Quicksand',sans-serif;color:#333}
+.page{max-width:430px;margin:0 auto;min-height:100vh;border:2px dashed #ffb3c1;padding:18px;background:#fff}
+.center{text-align:center}
+.red{color:#d61f2c}.blue{color:#1a3a8f}
+.script{font-family:'Caveat',cursive}
+h1.script{font-size:42px;margin:5px 0}
+h2.script{font-size:34px;margin:5px 0;color:#d61f2c}
+.small{font-size:13px;color:#555}
+.boxes{display:flex;gap:8px;justify-content:center;margin:18px 0}
+.boxes input{width:52px;height:52px;text-align:center;font-size:26px;border:2px solid #ffb3c1;border-radius:10px;outline:none;font-weight:bold}
+.btn{display:inline-block;padding:11px 28px;border:1.5px solid #d61f2c;background:#fff;color:#d61f2c;border-radius:30px;font-weight:bold;cursor:pointer;margin:8px 4px;font-size:14px}
+.btn-fill{background:#d61f2c;color:#fff}
+.hidden{display:none}
+.error{border:1.5px solid #d61f2c;color:#d61f2c;padding:8px 16px;border-radius:10px;display:inline-block;font-size:14px;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.card{border:1.5px solid #ffccd5;border-radius:14px;padding:16px 8px;text-align:center;cursor:pointer}
+.card span{font-size:38px}.card p{margin:8px 0 0;font-size:13px;font-weight:700}
+.polaroid{background:#fff;border:1px solid #eee;box-shadow:0 4px 12px rgba(0,0,0,.1);padding:8px 8px 18px;border-radius:6px;margin:12px 0;transform:rotate(-2deg)}
+.polaroid img{width:100%;border-radius:4px;display:block}
+.polaroid:nth-child(2){transform:rotate(2deg)}
+.polaroid p{margin:6px 0 0;font-family:'Caveat',cursive;font-size:20px;color:#d61f2c}
+.letter{border-left:4px solid #d61f2c;background:#fffafa;padding:18px;text-align:left;line-height:1.8;font-size:15px;border-radius:0 12px 12px 0}
+.flower-box{border:1.5px solid #eee;border-radius:12px;padding:12px;margin:8px 0;font-size:13px;text-align:left}
+.song-box{border:1.5px solid #ffccd5;border-radius:16px;padding:18px;text-align:center}
+</style>
+</head>
+<body>
+<div class="page center" id="page-lock">
+<div style="display:flex;justify-content:space-between"><span>🕷️</span><span style="font-size:30px">❤️</span></div>
+<div style="margin-top:30px;font-size:40px">🕷️🔒</div>
+<h1 class="script red">enter a secret date</h1>
+<p class="small">a date only we know ♡</p>
+<div class="boxes"><input id="d1" maxlength="1" inputmode="numeric"><input id="d2" maxlength="1" inputmode="numeric"><input id="d3" maxlength="1" inputmode="numeric"><input id="d4" maxlength="1" inputmode="numeric"></div>
+<div id="err" class="hidden"><span class="error">NO TRY AGAIN</span></div><br>
+<button class="btn" onclick="unlock()">UNLOCK ♡</button>
+<p class="small">Hint: the year he was born - 2007</p>
+</div>
+<div class="page center hidden" id="page-hello">
+<div style="font-size:60px;margin-top:30px">🕷️</div>
+<div class="blue script" style="font-size:34px">Hello</div>
+<h1 class="script red" style="font-size:48px">My Love!</h1>
+<p>would you like to open your gift?</p>
+<button class="btn btn-fill" onclick="show('page-gifts')">YES PLEASE</button><br>
+<button class="btn" onclick="noThanks()">NO THANKS</button>
+<p id="no-msg" class="small"></p>
+</div>
+<div class="page center hidden" id="page-gifts">
+<div>🕷️ <span class="script red" style="font-size:36px">pick a gift</span></div>
+<p class="small">choose one to open ↓</p>
+<div class="grid">
+<div class="card" onclick="show('page-mem')"><span>📸</span><p>Captured<br>Memories</p></div>
+<div class="card" onclick="show('page-flowers')"><span>🌷</span><p>Virtual<br>Flowers</p></div>
+<div class="card" onclick="show('page-song')"><span>🎧</span><p>our<br>song</p></div>
+<div class="card" onclick="show('page-letter')"><span>🕷️❤️</span><p>Love<br>Letter</p></div>
+</div>
+<button class="btn" onclick="show('page-hello')">RETURN</button>
+</div>
+<div class="page center hidden" id="page-mem">
+<div style="font-size:40px">📸</div>
+<div class="polaroid"><img src="https://i.postimg.cc/44jRrYjC/3AEBBEF2-0B54-402B-999F-62C413803F26.jpg"><p>my hero ❤️</p></div>
+<div class="polaroid"><img src="https://i.postimg.cc/xdZ6czKw/IMG-2246.jpg"><p>us, forever ❤️</p></div>
+<div class="polaroid"><img src="https://i.postimg.cc/zDKxG33j/IMG-2249.jpg"><p>your eyes 🥺❤️</p></div>
+<h2 class="script">our memories</h2>
+<button class="btn" onclick="show('page-gifts')">RETURN</button>
+</div>
+<div class="page center hidden" id="page-flowers">
+<div style="font-size:40px">🕷️🌷</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:left">
+<div class="flower-box">"I love you and every little thing about you ❤️"</div>
+<div class="flower-box">"The heart and warmth of my home 🏠"</div>
+<div class="flower-box">"I get lost in your eyes, nothing else compares"</div>
+<div class="flower-box">"My hero and my greatest pride 💪"</div>
+<div class="flower-box">"Everything sweet reminds me of you"</div>
+<div class="flower-box">"My whole world and everything in it 🌍"</div>
+<div class="flower-box">"The father of my future kids ❤️"</div>
+<div class="flower-box">"My family, my home, and my everything ❤️"</div>
+</div>
+<div class="script red" style="font-size:32px;margin-top:10px">TULIP</div>
+<p class="small">just like you — rare & beautiful</p>
+<h2 class="script">for you</h2>
+<button class="btn" onclick="show('page-gifts')">RETURN</button>
+</div>
+<div class="page center hidden" id="page-song">
+<p class="blue script" style="font-size:24px">this song always makes me think of you</p>
+<div class="song-box">
+<div style="font-size:60px">🕷️🎧</div>
+<h3>our song<br><span class="script red" style="font-size:22px">for you ♫</span></h3>
+<a href="https://open.spotify.com/intl-fr/track/1cUvTaX0WHQZNd8WLHn3Fx" target="_blank" class="btn btn-fill">▶ PLAY ON SPOTIFY</a>
+<p class="small">every lyric feels like us 💕</p>
+</div>
+<h2 class="script">our song</h2>
+<button class="btn" onclick="show('page-gifts')">RETURN</button>
+</div>
+<div class="page hidden" id="page-letter">
+<div class="center" style="font-size:40px">🕷️❤️</div>
+<div class="letter">
+<p><i>To my beloved,</i></p>
+<p>Nta bzaf kter men ghir wahed l-insan 3adi f 3iniya, kter men dakchi li 3emrek t-kheyelt.</p>
+<p>Parfois, kan-9elleb 3la l-kelmat bach n-3ebber lik chno kat-3ni liya, o kan-7ess b7al l-kelmat 9lal.</p>
+<p>Nta l-ewwel wahed li 7essit m3ah b7al haka. Ma 3emri kount kan-t-kheyel ghadi n-l9a chi wahed b7alek, chi wahed li ghadi y-welli joze2 men nhari, men 7yati kamla.</p>
+<p>9bel mennek, 3emri ma t-kheyelt chi wahed ghadi y-welli mohim liya b had d-daraja. Nta l-ewwel wahed li bghit y-koun 7daya dima.</p>
+<p>Nta l-wahed li kan-fekker fih mli kan-koun fer7ana, o mli kan-koun 3ayana, o mli kan-koun m-khel3a. Nta l-wahed li kan-fekker fih f kol nhar.</p>
+<p>2007 machi ghir 3am. Hiya l-3am li tzad fih a7sen wahed 3reft f 7yati. L-3am li tzad fih l-insan li ghadi y-beddel 7yati kamla.</p>
+<p>Kan-bghi n-gol lik: kan-bghiik, o ghadi n-b9a kan-bghiik. Nta l-ghali dyali.</p>
+<p style="text-align:right">I love you always,<br><span class="script red" style="font-size:24px">Your love ♡</span></p>
+</div>
+<div class="center"><h2 class="script">a letter</h2><button class="btn" onclick="show('page-gifts')">RETURN</button></div>
+</div>
+<script>
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo(0,0);}
+function unlock(){var code=document.getElementById('d1').value+document.getElementById('d2').value+document.getElementById('d3').value+document.getElementById('d4').value;if(code==='2007'){show('page-hello');}else{document.getElementById('err').classList.remove('hidden');document.querySelectorAll('.boxes input').forEach(i=>i.value='');document.getElementById('d1').focus();}}
+function noThanks(){document.getElementById('no-msg').innerText='Hahaha you have to say YES! 🕷️❤️';}
+document.querySelectorAll('.boxes input').forEach((inp,i,arr)=>{inp.addEventListener('input',()=>{if(inp.value&&i<3)arr[i+1].focus();});});
+</script>
+</body>
+</html>
